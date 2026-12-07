@@ -16,8 +16,7 @@
  :language 
  "Closed quantifier-free formulas built over an arbitrary expansion of the
   FixedSizeBitVectors and ArraysEx signatures with free sort and function
-  symbols, but with the restriction that all array terms have sort of the 
-  form (Array (_ BitVec i) (_ BitVec j)) for some i, j > 0.
+  symbols.
  "
 
  :extensions "As in the logic QF_BV."
