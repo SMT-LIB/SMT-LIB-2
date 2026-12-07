@@ -25,9 +25,6 @@
   - all terms of sort Real are linear, that is, have no occurrences of the
     function symbols * and /, except as specified in the 
     :extensions attribute;
-  - all array terms have sort 
-    (Array Int Real) or 
-    (Array Int (Array Int Real)).
  "
 
 :extensions

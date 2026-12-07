@@ -21,7 +21,6 @@
   - all terms of sort Int are linear, that is, have no occurrences of the
     function symbols *, /, div, mod, and abs, except as specified in the 
     :extensions attributes;
-  - all array terms have sort (Array Int Int).
  "
 
  :extensions

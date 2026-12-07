@@ -15,8 +15,7 @@
 
  :language 
  "Closed quantifier-free formulas built over the FixedSizeBitVectors and
-  ArraysEx signatures, with the restriction that all array terms have sort of
-  the form (Array (_ BitVec i) (_ BitVec j)) for some i, j > 0.
+  ArraysEx signatures.
  "
 
  :extensions "As in the logic QF_BV."
